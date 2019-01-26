@@ -3,7 +3,7 @@
 解决方法：在项目配置文件中加入：
   > spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
 
-* 项目连接MySQL运行报错The server time zone value 'ÖÐ¹ú±ê×¼Ê±¼ä' is unrecognized or represents more……：该错误是time zone时区错误，mysql默认使用SYSTEM（美国时间），而中国要比美国迟8个小时。
+* 项目连接MySQL运行报错**The server time zone value 'ÖÐ¹ú±ê×¼Ê±¼ä' is unrecognized or represents more……**：该错误是time zone时区错误，mysql默认使用SYSTEM（美国时间），而中国要比美国迟8个小时。
 解决方法：采用+8:00格式
 使用root用户登录mysql，输入：
   > set global time_zone=’+8:00’;
